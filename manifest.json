@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "FocusFlow AI",
+  "version": "1.1",
+  "description": "Agentic tab management using built-in Gemini Nano.",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "aiLanguageModel",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
