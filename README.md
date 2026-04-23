@@ -1,9 +1,9 @@
 # FocusFlow AI 🧠
 
-An intelligent Chrome Extension that uses **built-in on-device AI (Gemini Nano)** to autonomously organize and group browser tabs based on content.
+An intelligent Chrome Extension that uses **built-in on-device AI (Groq)** to autonomously organize and group browser tabs based on content.
 
 ## 🚀 Technical Highlights
-- **Engine:** Built-in Chrome `aiLanguageModel` (Gemini Nano).
+- **Engine:** Built-in Chrome `aiLanguageModel` (Groq).
 - **Architecture:** Manifest V3 with Service Worker orchestration.
 - **Privacy:** 100% Local processing—no tab data leaves your browser.
 
